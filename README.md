@@ -6,7 +6,7 @@
 ---
 
 ## 🛡️ **About Me:**
-- 🎓 **Education:** B.Eng. Graduate | Pursuing more certifications in Cybersecurity  
+- 🎓 **Education:** B.Eng. Graduate | Pursuing more depth in Cybersecurity  
 - 🧑‍💻 **Specialties:** Network Monitoring, Cloud Security, SOC Analysis, Vulnerability Assessment  
 
 ---
