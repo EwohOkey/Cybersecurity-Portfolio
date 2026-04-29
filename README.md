@@ -1,56 +1,62 @@
-# Hello, My name is Onisokumetu Okey Ewoh
-<a href="https://linkedin.com"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+# 👋 Hi, I'm Okey!  
 
-Cybersecurity practitioner focused on cloud security and network defense. I build hands-on labs using Splunk, Wazuh, Nmap, Wireshark, PuTTY, Kali Linux, and Parrot OS to simulate attacks, analyze traffic, and detect threats.
+🚀 **Cybersecurity Specialist | SOC Analyst | Cloud Security Analyst**  
+🔐 Passionate about Network Defense, Cloud Security, Vulnerability Assessment, SIEM, and Cyber Defense.
 
-## Objective
-Having Chemical Engineering background, I developed the appetite for securing systems and this led me to cybersecurity, which I aim to build solutions for cloud security and network defense, using tools like Splunk, Wazuh, Nmap, Wireshark, PuTTY, Kali Linux, and Parrot OS. My goal is to improve threat detection skills, and continuously grow in securing modern infrastructures.
+---
 
-## Skills
-[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
+## 🛡️ **About Me:**
+- 🎓 **Education:** B.Eng. Graduate | Pursuing more certifications in Cybersecurity  
+- 🧑‍💻 **Specialties:** Network Monitoring, Cloud Security, SOC Analysis, Vulnerability Assessment  
 
-| Skill                                         | Associated Project         |
-|-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
-| Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
-| Security Automation with Shuffle SOAR         | SOC Automation Lab|
-| Incident Response Planning and Execution      | SOC Automation Lab|
-| Case Management with TheHive                  | SOC Automation Lab|
-| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
+---
 
-## Tools
-[Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
+## ⚡ **Skills:**
+- **Languages:** Python  
+- **Cybersecurity:** Network Monitoring, Vulnerability Assessment, Cloud Security, SOC Analysis
+- **Tools:** Nmap, Wireshark, Nessus, OpenVAS, AWS Inspector, Prowler, Wazuh, Surricata, Splunk
 
-### Network
-<div>
-    <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Zeek-777BB4?&style=for-the-badge&logo=Zeek&logoColor=white" />
-</div>
+---
 
-### Endpoint
-<div>
-    <img src="https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Velociraptor-4B275F?&style=for-the-badge&logo=Velociraptor&logoColor=white" />
-</div>
+## 🔍 **Key Projects:**
 
-### SIEM
-<div>
-    <img src="https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
-</div>
+### 🛠️ **OSINT Recon Toolkit**  
+**Description:** Python-based OSINT toolkit.  
+- Modules for **Domain, IP, Email, Social Media, and Password OSINT**.  
+[🔗 Project Repository](https://github.com/parth1886/osint-toolkit)
 
-## Certifications
-[Provide certifications that you have obtained. Use ChatGPT to help create the link - Remove this afterwards]]
-<div>
-<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-Network%2B-007ACC?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-A%2B-4D4D4D?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-CDSA-006400?&style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/-CCD-000080?&style=for-the-badge&logoColor=white" />
-</div>
+### 🔎 **VAPT Scanning Website**  
+**Description:** A web-based tool for Vulnerability Assessment and Penetration Testing (VAPT).  
+- **Technologies:** Python, PHP, SQL  
+- Features: Automated scans, detailed vulnerability reports, and remediation guides.  
+[🔗 Project Repository](https://github.com/parth1886/vapt-scanner)
 
-## Projects
-- Detection Lab
-- SOC Automation Project
+---
+
+## 📜 **Certifications:**
+- 🛡️ **Networking Basics Issued by Cisco**  
+- 🔍 **Cybersecurity Essentials Issued by Cisco**  
+- 💻 **Ethical Hacker Issued by Cisco**  
+- 🌐 **Junior Cybersecurity Analyst Career Path Issued by Cisco**
+- 🌐 **Ethical Hacking Essentials (EHE) Issued by EC-Council **
+
+- [Click here to view my Certifications](https://drive.google.com/drive/folders/1GVOdN8mcP4al0FLJNcy9_7Yv_2PlDB_w?usp=sharing)
+
+---
+
+## 📄 **Resume:**  
+[Click here to view my resume](https://drive.google.com/file/d/1RoZgIrM3dtKvTzA8c5jGChDDupxm9i5C/view?usp=sharing)  
+
+---
+
+## 🎥 **Educational Content:**
+I create videos explaining cybersecurity concepts:
+- **DVWA Vulnerabilities:** SQL Injection, CSRF, and more.  
+- **OSINT Techniques:** Recon tools, search engine dorks, and social media investigations.  
+Check out my channel: [s3cure83](https://www.youtube.com/@Secure83)
+
+---
+
+## 🌐 **Connect with Me:**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/parth-virani-p9313515193)  
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-red)](https://www.youtube.com/@Secure83)  
